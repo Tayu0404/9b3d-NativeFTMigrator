@@ -1,0 +1,11 @@
+*.unitypackage
+Library/
+Temp/
+Logs/
+UserSettings/
+.vs/
+.idea/
+*.csproj
+*.sln
+.DS_Store
+Thumbs.db
