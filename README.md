@@ -10,10 +10,10 @@ VRCFT 用の MA プレハブ(名前に `MA_UE_VRCFT` を含むもの)で動か�
 |---|---|
 | Unity 2022.3 | VRChat の推奨バージョン |
 | VRChat Avatars SDK 3.10.6 以降 | ネイティブ Face Tracking に対応した版 |
-| Modular Avatar | 「フェイストラッキング」トグルの作成に使用 |
-| 九尾の傍観者 | |
+| [Modular Avatar](https://modular-avatar.nadena.dev/ja) | 「フェイストラッキング」トグルの作成に使用 |
+| [オリジナル3Dモデル 九尾の傍観者](https://booth.pm/ja/items/5250102)(アバターショップ コトブキヤ) | |
 | [【九尾の傍観者用(v1, v2両対応)】【フェイストラッキングアドオン付き】表情追加・調整用Shapeキー追加パッチ](https://booth.pm/ja/items/7230864)(syebunの工房)**v2.1** | フェイストラッキング用のシェイプキー(`JawOpen` など)が入っているのは v2.1 です。v2.0 では動きません |
-| FaceEmo(任意) | 「フェイストラッキング」トグルで FaceEmo のジェスチャー・まばたきと切り替えます |
+| [FaceEmo](https://booth.pm/ja/items/4915091)(任意) | 「フェイストラッキング」トグルで FaceEmo のジェスチャー・まばたきと切り替えます |
 
 このリポジトリには、上記のアバター・パッチのデータは含まれていません。
 
