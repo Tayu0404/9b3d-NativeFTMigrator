@@ -27,9 +27,8 @@ VRCFT 用の MA プレハブ(名前に `MA_UE_VRCFT` を含むもの)で動か�
 
 ### Native Face Tracking Migrator(`Tools → Tayu → Native Face Tracking Migrator`)
 
-1. 大元のアバターの Prefab をダブルクリックして、Prefab Mode で開きます(シーン上のインスタンスで実行すると、Prefab には保存されません)。
-2. 「アバター」に Prefab Mode のアバターを指定して「実行」を押します。
-3. `Ctrl+S` で保存します。
+1. 「アバター」にシーン上のアバターを指定します。
+2. 「実行」を押します。
 
 実行するたびに、次の内容を作り直します。
 
@@ -49,12 +48,11 @@ VRCFT 用の MA プレハブ(名前に `MA_UE_VRCFT` を含むもの)で動か�
 
 ### FT Doctor(`Tools → Tayu → FT Doctor(フェイストラッキング点検)`)
 
-アバター1体、または指定したフォルダ内のアバター Prefab(と Variant の大元)をまとめて点検し、壊れているところを直します。
+アバター1体、または指定したフォルダ内のアバター Prefab をまとめて点検し、壊れているところを直します。
 
 - Face Tracking Meshes の空欄・参照切れ、シーン上でメッシュが「なし」に上書きされていないか
 - Blendshapes Set に実在するシェイプが割り当てられているか
 - LipSync が Face Tracking 用か
-- Variant に残った Face Tracking の上書き(「上書きを元に戻す」で大元の設定に戻します)
 
 ### FTBuildCheck(自動)
 

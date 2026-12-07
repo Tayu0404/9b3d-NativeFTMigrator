@@ -177,11 +177,6 @@ namespace Tayu.FTMigration
                 MessageType.Info);
 
             avatar = (VRCAvatarDescriptor)EditorGUILayout.ObjectField("アバター", avatar, typeof(VRCAvatarDescriptor), true);
-            if (avatar != null && IsSceneInstance(avatar))
-                EditorGUILayout.HelpBox(
-                    "シーン上のPrefab(Variant)が指定されています。ここで変えた内容はシーンの上書きになり、Prefabには保存されません。\n" +
-                    "大元や全Variantに反映したい場合は、Prefabをダブルクリックして Prefab Mode で開き、その中のアバターを指定してください。",
-                    MessageType.Warning);
             oldPrefabOverride = (GameObject)EditorGUILayout.ObjectField(
                 new GUIContent("旧プレハブ(空欄で自動検出)", "VRCFT用のMAプレハブ(名前に MA_UE_VRCFT を含むもの)。空欄ならアバター内から自動で探します。"),
                 oldPrefabOverride, typeof(GameObject), true);
@@ -1451,14 +1446,6 @@ namespace Tayu.FTMigration
         }
 
         // ---------------------------------------------------------------- FaceEmo編集用の切り替え
-
-        static bool IsSceneInstance(VRCAvatarDescriptor d)
-        {
-            if (d == null || EditorUtility.IsPersistent(d)) return false;
-            if (PrefabStageUtility.GetCurrentPrefabStage() != null &&
-                PrefabStageUtility.GetPrefabStage(d.gameObject) != null) return false;
-            return PrefabUtility.IsPartOfPrefabInstance(d);
-        }
 
         static string LipSyncName(SerializedProperty lip)
         {

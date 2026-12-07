@@ -70,7 +70,7 @@ namespace Tayu.FTMigration
         {
             EditorGUILayout.LabelField("フェイストラッキング点検・修正", EditorStyles.boldLabel);
             EditorGUILayout.HelpBox(
-                "シーンやPrefab Modeのアバターを1体点検するか、指定したフォルダ内のアバターPrefab(とVariantの大元)をまとめて点検します。\n" +
+                "シーン上のアバターを1体点検するか、指定したフォルダ内のアバターPrefabをまとめて点検します。\n" +
                 "Prefabファイルの修正は大元にだけ行い、Variantには「上書きを元に戻す」だけを行います。",
                 MessageType.Info);
 
